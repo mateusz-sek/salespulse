@@ -1,6 +1,6 @@
 # SalesPulse BI — System Analityki Sprzedaży, Marży i Produktów (ETL + SQL KPI)
 
-🌐 **Live Demo (Aplikacja online):** [https://onrender.com](https://onrender.com)  
+🌐 **Live Demo (Aplikacja online): https://salespulse-jvoh.onrender.com/ 
 📄 **Przykładowy plik do testów importu:** [`sample_sales.csv`](./sample_sales.csv)
 
 Aplikacja webowa klasy Business Intelligence zbudowana w **Laravel 13**, umożliwiająca import transakcji sprzedażowych z plików CSV, normalizację katalogu produktów oraz analizę kluczowych wskaźników KPI w czasie rzeczywistym.
