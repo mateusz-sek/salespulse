@@ -1,0 +1,11 @@
+product_name,category,sku,region,quantity,revenue,cost,sale_date
+Laptop Dell XPS 15,Elektronika,SKU-DELL-01,Pomorskie,2,14000.00,9800.00,2026-11-05
+Monitor LG UltraWide 34,Elektronika,SKU-LG-34,Mazowieckie,3,7500.00,5100.00,2026-11-12
+Biurko Ergonomiczne Pro,Biuro,SKU-DESK-02,Pomorskie,4,6400.00,3800.00,2026-11-18
+Fotel Biurowy Herman,Biuro,SKU-CHAIR-01,Wielkopolskie,2,8200.00,5400.00,2026-11-22
+Stacja Dokująca USB-C,Akcesoria,SKU-DOCK-05,Małopolskie,6,3600.00,1900.00,2026-11-28
+Laptop Dell XPS 15,Elektronika,SKU-DELL-01,Mazowieckie,1,7000.00,4900.00,2026-12-01
+Monitor LG UltraWide 34,Elektronika,SKU-LG-34,Pomorskie,2,5000.00,3400.00,2026-12-03
+Klawiatura Mechaniczna Keychron,Akcesoria,SKU-KEY-09,Dolnośląskie,5,2500.00,1350.00,2026-12-05
+Biurko Ergonomiczne Pro,Biuro,SKU-DESK-02,Mazowieckie,2,3200.00,1900.00,2026-12-06
+Mysz Bezprzewodowa MX Master,Akcesoria,SKU-MX-03,Pomorskie,8,3200.00,1800.00,2026-12-08
