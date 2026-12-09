@@ -7,6 +7,8 @@ use App\Models\Product;
 use App\Models\Sale;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Validation\ValidationException;
+
 
 class CsvImportService
 {
@@ -20,7 +22,14 @@ class CsvImportService
             ]);
 
             $handle = fopen($file->getRealPath(), 'r');
-            fgetcsv($handle); 
+            $header = fgetcsv($handle, 1000, ',');
+
+            if (! $header || count($header) < 8) {
+                fclose($handle);
+                throw ValidationException::withMessages([
+                'csv_file' => 'Nieprawidłowa struktura pliku CSV — wymagane 8 kolumn oddzielonych przecinkiem.',
+            ]);
+        } 
 
             $count = 0;
 
@@ -55,6 +64,12 @@ class CsvImportService
             }
 
             fclose($handle);
+
+            if ($count === 0) {
+                throw ValidationException::withMessages([
+                    'csv_file' => 'Plik CSV nie zawiera żadnych poprawnych wierszy do zaimportowania.',
+                ]);
+            }
 
             $batch->update(['rows_count' => $count]);
 

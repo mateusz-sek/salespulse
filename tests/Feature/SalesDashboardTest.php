@@ -69,5 +69,22 @@ class SalesDashboardTest extends TestCase
      $response->assertStatus(403);
      $this->assertDatabaseHas('import_batches', ['id' => $batch->id]);
  }
+     public function test_csv_with_invalid_column_count_is_rejected(): void
+    {
+        $user = User::factory()->create();
+
+        $badCsv = UploadedFile::fake()->createWithContent(
+            'bad_columns.csv',
+            "product_name,category,sku\nLaptop Dell,Elektronika,SKU-1"
+        );
+
+        $response = $this->actingAs($user)->post(route('dashboard.import'), [
+            'csv_file' => $badCsv,
+        ]);
+
+        $response->assertSessionHasErrors('csv_file');
+        $this->assertDatabaseCount('import_batches', 0);
+    }
+
 
 }
